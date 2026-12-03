@@ -67,3 +67,12 @@ footer{background:#2c0509;color:#cdbb9c;text-align:center;padding:2rem 1rem;font
 .source{font-size:.88rem;color:var(--m);margin:0 0 1rem}
 footer .ig{display:inline-flex;align-items:center;gap:.35rem;vertical-align:middle}
 footer .ig svg{width:1.05em;height:1.05em;fill:currentColor}
+
+.guide h3{color:var(--b);font-size:1.2rem;margin:1.8rem 0 .6rem}
+.guide .tbl{overflow-x:auto;margin:1.2rem 0 1.8rem;-webkit-overflow-scrolling:touch}
+.guide table{width:100%;border-collapse:collapse;font-size:.95rem;background:#fff;border:1px solid #e8dcc4}
+.guide th,.guide td{border:1px solid #e8dcc4;padding:.65rem .8rem;text-align:left;vertical-align:top}
+.guide th{background:var(--b);color:var(--g);font-family:Cinzel,serif;font-weight:700;font-size:.8rem;letter-spacing:.03em}
+.guide tr:nth-child(even) td{background:#f7f1e6}
+.guide .also{font-size:.95rem;margin:0 auto;max-width:1100px;padding:1rem 1.25rem 0}
+.guide caption{caption-side:top;text-align:left;font-size:.85rem;color:var(--m);padding:0 0 .5rem}
